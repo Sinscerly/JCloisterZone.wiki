@@ -6,7 +6,7 @@ Requirements:
 * Maven ([install](https://maven.apache.org/install.html))
 
 1. Download the git repo
-2. run 'mvn install'
+2. run `mvn install`
 
 Running the engine on localhost for the JCloisterZone-Client:
 * `java -jar build\Engine.jar -port 9001`
