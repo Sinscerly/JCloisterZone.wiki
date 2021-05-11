@@ -20,5 +20,5 @@ The client application can be found here: [github.com/farin/JCloisterZone-Client
 1. Go to %AppData%
    1. open 'Electron/jcz-config.json'
    2. edit:
-      1. `devMode`: `true`
-      2. `enginePath`: `localhost:9001`
+      1. 'devMode': 'true'
+      2. 'enginePath': 'localhost:9001'
