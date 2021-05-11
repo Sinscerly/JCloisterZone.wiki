@@ -16,10 +16,11 @@ The client application can be found here: [github.com/farin/JCloisterZone-Client
    1. if application starts 👍 
 
 
-### Client application use dev engine
+### Client application use dev engine 
 1. Go to %AppData%
    1. open 'Electron/jcz-config.json'
    2. edit:
       1. 'devMode': 'true'
       2. 'enginePath': 'localhost:9000'
-2. run `yarn run dev`
+2. start local engine: [local engine setup](setup-dev-engine)
+3. run `yarn run dev`
