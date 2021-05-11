@@ -22,5 +22,5 @@ The client application can be found here: [github.com/farin/JCloisterZone-Client
    2. edit:
       1. 'devMode': 'true'
       2. 'enginePath': 'localhost:9000'
-2. start local engine: [local engine setup](setup-dev-engine)
+2. start local engine: [local engine setup](setup-dev-engine#running-the-engine-on-localhost-for-the-jcloisterzone-client)
 3. run `yarn run dev`
