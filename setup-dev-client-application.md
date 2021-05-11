@@ -11,9 +11,9 @@ The client application can be found here: [github.com/farin/JCloisterZone-Client
 ### Steps:
 1. Download the git repo
 2. run `yarn install`
-2. 1. fix errors.
+   1. fix errors.
 3. yarn run dev
-3. 1. if application starts 👍 
+   1. if application starts 👍 
 
 
 ### Running the engine on localhost for the JCloisterZone-Client:
