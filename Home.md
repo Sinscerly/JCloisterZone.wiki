@@ -1,5 +1,5 @@
 Welcome to the JCloisterZone wiki!
 
 Setup for developing:
-* Engine
+* [engine](setup-dev/engine)
 * Client application
