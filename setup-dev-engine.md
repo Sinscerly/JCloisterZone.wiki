@@ -9,4 +9,4 @@ Requirements:
 2. run 'mvn install'
 
 Running the engine on localhost for the JCloisterZone-Client:
-* 'java -jar build\Engine.jar -port 9001'
+* `java -jar build\Engine.jar -port 9001`
