@@ -22,3 +22,4 @@ The client application can be found here: [github.com/farin/JCloisterZone-Client
    2. edit:
       1. 'devMode': 'true'
       2. 'enginePath': 'localhost:9001'
+2. run `yarn run dev`
